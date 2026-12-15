@@ -1,6 +1,6 @@
 # LAGAT sidebar dialogs.
 # One dialog per block, with an empty line between blocks.
-# The last line of a block may start with "—" or "-": it is shown smaller, as who said it and the movie.
+# The last line of a block may start with "—" or "-": it is shown smaller.
 # Lines starting with # are notes like these and are never shown.
 # Any script works: English, हिन्दी, ગુજરાતી.
 # Making new ones (yourself or with AI)? Follow rule.md in this folder.
