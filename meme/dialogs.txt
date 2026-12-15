@@ -3,7 +3,7 @@
 # The last line of a block may start with "—" or "-": it is shown smaller, as who said it and the movie.
 # Lines starting with # are notes like these and are never shown.
 # Any script works: English, हिन्दी, ગુજરાતી.
-# Lines marked [Dummy] are placeholders: replace them with your own favourite dialogs.
+# Making new ones (yourself or with AI)? Follow rule.md in this folder.
 
 # ---------- Bollywood ----------
 
@@ -12,18 +12,6 @@ Mogambo khush hua!
 
 मोगैम्बो खुश हुआ!
 — मोगैम्बो, मिस्टर इंडिया (1987)
-
-[Dummy] Put your favourite Golmaal dialog here.
-— Golmaal
-
-[Dummy] Put your favourite Hungama dialog here.
-— Hungama (2003)
-
-[Dummy] Put your favourite Hulchul dialog here.
-— Hulchul (2004)
-
-[Dummy] Put your favourite Chup Chup Ke dialog here.
-— Chup Chup Ke (2006)
 
 # ---------- Marvel / Avengers ----------
 
@@ -120,6 +108,38 @@ A girl has no name.
 
 Dracarys.
 — Daenerys Targaryen, Game of Thrones
+
+# ---------- LAGAT office jokes (own lines, so no movie credit) ----------
+
+When the SUMMARY totals match Excel: Mogambo khush hua!
+— LAGAT office wisdom
+
+हिसाब बराबर। मोगैम्बो खुश हुआ!
+— LAGAT office wisdom
+
+PADTAR 5.179… sab golmaal hai!
+— LAGAT office wisdom
+
+One small typo in GLX, and hungama ho gaya.
+— LAGAT office wisdom
+
+Month-end closing: hulchul hi hulchul.
+— LAGAT office wisdom
+
+Deleting a CUT… chup chup ke.
+— LAGAT office wisdom
+
+LABOUR, POLISH, SUMMARY… Avengers, assemble!
+— LAGAT office wisdom
+
+I am inevitable.
+— GLX, on every CUT
+
+Brace yourselves: month-end is coming.
+— LAGAT office wisdom
+
+Say my name. LAGAT.
+— LAGAT office wisdom
 
 # ---------- Test lines (delete them once real dialogs are in) ----------
 
