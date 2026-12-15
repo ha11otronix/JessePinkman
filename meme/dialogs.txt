@@ -13,6 +13,9 @@ Mogambo khush hua!
 मोगैम्बो खुश हुआ!
 — मोगैम्बो, मिस्टर इंडिया (1987)
 
+Bahen Darr Gayi !
+
+
 # ---------- Personal ----------
 Pilu Panju
 
@@ -23,139 +26,24 @@ Hakuna Matata
 Heri Maguri ?
 - Harry Maguire
 
-# ---------- Marvel / Avengers ----------
-
-I am Iron Man.
-— Tony Stark, Iron Man (2008)
-
-I can do this all day.
-— Steve Rogers, Captain America: The First Avenger (2011)
-
-That's my secret, Captain. I'm always angry.
-— Bruce Banner, The Avengers (2012)
-
-Puny god.
-— Hulk, The Avengers (2012)
-
-We have a Hulk.
-— Tony Stark, The Avengers (2012)
-
-Perfectly balanced, as all things should be.
-— Thanos, Avengers: Infinity War (2018)
-
-I don't feel so good.
-— Peter Parker, Avengers: Infinity War (2018)
-
-I am inevitable.
-— Thanos, Avengers: Endgame (2019)
-
-And I... am... Iron Man.
-— Tony Stark, Avengers: Endgame (2019)
-
-Avengers... assemble.
-— Captain America, Avengers: Endgame (2019)
-
-I love you 3000.
-— Avengers: Endgame (2019)
-
-Whatever it takes.
-— Avengers: Endgame (2019)
+Mare Surati Jevu Thavu Chhe !
 
 # ---------- Breaking Bad ----------
 
 Say my name.
-— Walter White, Breaking Bad
 
 I am the one who knocks!
-— Walter White, Breaking Bad
 
 Yeah, Mr. White! Yeah, science!
-— Jesse Pinkman, Breaking Bad
 
 Better call Saul!
-— Saul Goodman, Breaking Bad
 
 Tread lightly.
-— Walter White, Breaking Bad
 
 Jesse, we need to cook.
-— Walter White, Breaking Bad
 
 I did it for me. I liked it. I was good at it. And I was really... I was alive.
-— Walter White, Breaking Bad
-
-# ---------- Game of Thrones ----------
-
-Winter is coming.
-— Ned Stark, Game of Thrones
-
-You know nothing, Jon Snow.
-— Ygritte, Game of Thrones
-
-A Lannister always pays his debts.
-— Game of Thrones
-
-Hodor.
-— Hodor, Game of Thrones
-
-Valar morghulis.
-— Game of Thrones
-
-I drink and I know things.
-— Tyrion Lannister, Game of Thrones
-
-When you play the game of thrones, you win or you die.
-— Cersei Lannister, Game of Thrones
-
-Chaos isn't a pit. Chaos is a ladder.
-— Littlefinger, Game of Thrones
-
-The night is dark and full of terrors.
-— Melisandre, Game of Thrones
-
-A girl has no name.
-— Arya Stark, Game of Thrones
-
-Dracarys.
-— Daenerys Targaryen, Game of Thrones
 
 # ---------- LAGAT office jokes (own lines, so no movie credit) ----------
 
-When the SUMMARY totals match Excel: Mogambo khush hua!
-— LAGAT office wisdom
-
 हिसाब बराबर। मोगैम्बो खुश हुआ!
-— LAGAT office wisdom
-
-PADTAR 5.179… sab golmaal hai!
-— LAGAT office wisdom
-
-One small typo in GLX, and hungama ho gaya.
-— LAGAT office wisdom
-
-Month-end closing: hulchul hi hulchul.
-— LAGAT office wisdom
-
-Deleting a CUT… chup chup ke.
-— LAGAT office wisdom
-
-LABOUR, POLISH, SUMMARY… Avengers, assemble!
-— LAGAT office wisdom
-
-I am inevitable.
-— GLX, on every CUT
-
-Brace yourselves: month-end is coming.
-— LAGAT office wisdom
-
-Say my name. LAGAT.
-— LAGAT office wisdom
-
-# ---------- Test lines (delete them once real dialogs are in) ----------
-
-[Test: no movie line] A dialog without a "—" line is shown without the small grey line.
-
-[Test: Gujarati script] આજે હિસાબ બરાબર મળી ગયો!
-
-[Test: long dialog] This is a long dummy dialog to check what the sidebar does with a lot of text. The card has room for about ten lines, so this one is cut off and ends with "… more". Clicking the card opens the whole dialog in a small window, so nothing is lost. The card always keeps the same height, so the sidebar does not jump when the dialog changes every five minutes.
-— Test, LAGAT
