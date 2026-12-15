@@ -5,18 +5,58 @@
 # Any script works: English, हिन्दी, ગુજરાતી.
 # Making new ones (yourself or with AI)? Follow rule.md in this folder.
 
-# ---------- Bollywood ----------
-
+#---------- Bollywood #----------
 Mogambo khush hua!
-— Mogambo, Mr. India (1987)
-
-मोगैम्बो खुश हुआ!
-— मोगैम्बो, मिस्टर इंडिया (1987)
 
 Bahen Darr Gayi !
 
+Utha le re deva, utha le... mereko nahi re, in dono ko utha le!
 
-# ---------- Personal ----------
+Yeh Babu Rao ka style hai!
+
+25 din mein paisa double!
+
+पैसा ही पैसा होगा!
+
+Zor zor se bolke sabko scheme bata de!
+
+कंट्रोल उदय, कंट्रोल!
+
+Kauwa kitna bhi washing machine mein nahale… bagula nahi banta.
+
+हम कोई मंदिर के घंटा है, कोई भी आके बजा जाता है.
+
+जो लड़की हमें चाहिए उसे हम नहीं चाहिए, और जिसे हम चाहिए वो किसको चाहिए?
+
+Kya maal hai yaar!
+
+पानी!
+
+Agar koi ghapla kiya toh tujhe fod daalunga.
+
+सांस लेता हूँ तो...
+
+Zyaada chapad-chapad kiye toh mooh mein chata ghoosedh dunga aur kholonga bhi.
+
+सड़क कहीं नहीं जाती है. यहीं है. आप को जाना पड़ता है.
+
+Ek to jungle mein aag, oopar se chaddi mein naag.
+
+ये कब हुआ?
+
+Hi Roopa, naha liya?
+
+Behen darr gayi, behen darr gayi!
+
+Main koi bottle se nikla hua bhoot hu?
+
+चुप कर बे कुत्ते!
+
+Teja main hoon, mark idhar hai.
+
+Murgiyon ka farm kholunga, poultry farm. Hazaaron murgiyan paalunga jo laakhon ande denge...
+
+#---------- Personal #----------
 Pilu Panju
 
 JBD
@@ -24,12 +64,10 @@ JBD
 Hakuna Matata
 
 Heri Maguri ?
-- Harry Maguire
 
 Mare Surati Jevu Thavu Chhe !
 
-# ---------- Breaking Bad ----------
-
+#---------- Breaking Bad #----------
 Say my name.
 
 I am the one who knocks!
@@ -44,6 +82,5 @@ Jesse, we need to cook.
 
 I did it for me. I liked it. I was good at it. And I was really... I was alive.
 
-# ---------- LAGAT office jokes (own lines, so no movie credit) ----------
-
+#---------- LAGAT office jokes (own lines, so no movie credit) #----------
 हिसाब बराबर। मोगैम्बो खुश हुआ!
